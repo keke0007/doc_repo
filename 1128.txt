@@ -1,0 +1,21 @@
+
+
+https://github.com/MervinPraison/PraisonAI
+
+
+
+Uber Engineering 分享的这篇关于企业级 skill 管理的长文很不错
+https://uber.com/us/en/blog/optimizing-ubers-agent-skills/
+
+核心内容是介绍他们内部怎么管理 AI Agent 的 skill
+一年来他们内部增长到 5000 多个 skill
+
+他们采用了三级分层机制：
+
+Domain：各团队自己写 发布很快速
+Core：广泛使用的 skill，由平台团队维护
+Always-on：还有约 100 个所有人默认加载的基础 skill
+
+还有对应的质量控制和成本优化的流程
+
+他们的结论也说了：随着模型变强 有些 Skill 反而要精简甚至淘汰 这也是我想大家面临的现状 大部分之前的各种 skill 都可以删除了

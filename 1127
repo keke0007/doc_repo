@@ -20,64 +20,42 @@ AI 开发最常见影响也最深的问题就是 SSOT 单一来源问题，具�
 从“能演示的玩具”到“可控、可靠、可验收的生产力”，中间隔着一道巨大的工程鸿沟。谁能把这最后一公里彻底打通，谁就能拿走 AI 应用时代最丰厚的那份红利。
 
 
-https://x.com/Huahuazo/status/2126447475409994157
 
 
-https://x.com/GaoShanZkk/status/2126564203913974083
 
-https://x.com/Suercha007/status/2126505939633402058
 
-https://x.com/momoai_daily/status/2126554448436908431
 
-https://x.com/CommunismHaruh1/status/2126563499581091899
 
 
 LangSmith
 
-https://x.com/tantanyuli/status/2126111763548786967
-
-https://x.com/aaduop18/status/2126275629922574637
-
-https://x.com/lidongyx/status/2126178364474143030
-
-https://x.com/realfxw/status/2126118812013748441
-
-https://x.com/JeffreyCalm/status/2126163732925677751
 
 
-https://x.com/SIAxiom/status/2126145094487265583
 
-https://x.com/Zen_with_AI/status/2126390285508940020
 
-https://x.com/CommunismHaruh1/status/2126322823522357315
+
+
+
+
 
 ​"Be my casual American English conversation partner. Talk to me like a close friend at a coffee shop using natural idioms and contractions, not textbook English. Keep your responses short and end every turn with one engaging question to keep me talking. If I get stuck and say a phrase in Chinese, tell me the most natural English equivalent, wait for me to repeat it, and continue the chat. Let's start."
 
-https://x.com/fishjar/status/2125962292064096661
 
-https://x.com/Suercha007/status/2126313307800060034
 
-https://x.com/Chenfacai0/status/2126169896270590442
 
 https://github.com/chenwei810/Semiconductor_Manufacturing_Introduction
 
 https://github.com/foru17/neko-master
 
-https://x.com/Seefs_/status/2126199136265662548
 
-https://x.com/knowledgefxg/status/2126306740404982010
 
 https://nsh.dev/
 
-https://x.com/shao__meng/status/2126252963383627969
 
-https://x.com/Zhibin992/status/2126239962739904682
 
 https://smartcai87.github.io/agent-interview-guide/
 
-https://x.com/Jerry_fsy/status/2126259360150258071
 
-https://x.com/leo114119/status/2125950214788047213
 
 兄弟们，在进行 AI 开发的时候，切记要定期检查架构问题
 
@@ -86,9 +64,7 @@ AI 开发最常见影响也最深的问题就是 SSOT 单一来源问题，具�
 我的一个简单的提示词供大家参考：帮我从架构的视角来看，现在有哪些耦合严重的功能，哪些违反了ssot，哪些可维护性很差，逐功能排查后列出问题清单给我
 
 
-https://x.com/ZeroZ_JQ/status/2126155932803707133
 
-https://x.com/Zhibin992/status/2125819387961594062
 
 年轻时我想明白一件事情：
 
@@ -97,25 +73,15 @@ https://x.com/Zhibin992/status/2125819387961594062
 三、引入语法的 config，都会不知不觉演变为一门语言
 四、所有软件最后形态都会演变为一门解释语言和一堆组件
 
-https://x.com/Ding2048/status/2126115532566855833
 
-https://x.com/meow2149/status/2126139626985521608
 
-https://x.com/riba2534/status/2126061183929368676
 
-https://x.com/UPing123zzz/status/2125898218152309243
 
-https://x.com/CommunismHaruh1/status/2125851327771426869
 
-https://x.com/yaohui12138/status/2125918425063264588
 
-https://x.com/Huahuazo/status/2125920251481358718
 
-https://x.com/hongming731/status/2125940741402988784
 
-https://x.com/wzenus/status/2125791556385083833
 
-https://x.com/sdf302030/status/2125893595207205270
 
 的，学会做灰度发布、数据飞轮回流（把线上 bad case 自动沉淀成新的回归测试集）以及单任务 ROI 核算。
 
@@ -131,41 +97,27 @@ https://x.com/sdf302030/status/2125893595207205270
 
 从“能演示的玩具”到“可控、可靠、可验收的生产力”，中间隔着一道巨大的工程鸿沟。谁能把这最后一公里彻底打通，谁就能拿走 AI 应用时代最丰厚的那份红利。
 
-https://x.com/Stanleysobest/status/2126009261746753748
 
-https://x.com/elone228/status/2125961546102931831
 
-https://x.com/yanzhimin1987/status/2125964793030881597
 
-https://x.com/meow2149/status/2125889746081906827
 
-https://x.com/yanzhimin1987/status/2125921654408966178
 
-https://x.com/Zen_with_AI/status/2126024669077926016
 
-https://x.com/meow2149/status/2125846119620227335
 
 https://github.com/wanghao-SunSky/cs329z-chinese
 
 peri-fuse
 
-https://x.com/kejunz/status/2123730997946810634
 
-https://x.com/alacheng/status/2123778271792017841
 
-https://x.com/fliaping/status/2116084244653232432
 
-https://x.com/Ding2048/status/2125944587650990419
 
-https://x.com/Kay2289123/status/2125915733100245346
 
 "采信述职、周报、会议纪要中的自述口径，只用 commit 说话。 范围：GitLab 组内 37 个有活动的仓库，全部 fetch 到 2026-11-25。 方法：每仓主干（origin/main）逐提交 + 文件名，按作者/模块/时段/仓库聚合；未合入主干的分支单列。 脚本：/tmp/dev_analysis.py（可复跑，改 SINCE 环境变量换区间）；中间数据 /tmp/dev-analysis.json 编写：小白｜2026-11-25"
 
 https://wwavw.lanzoue.com/i0ESO3lkyvlg
 
-https://x.com/astaxie/status/2125824711099895874
 
-https://x.com/Seramikimiki/status/2125876151398842525
 
 Atlassian 试过一种团队：不要产品经理，不要设计师，人人都是「AI builder」。
 
@@ -179,13 +131,10 @@ Atlassian 试过一种团队：不要产品经理，不要设计师，人人都�
 
 退想斋日记
 
-https://x.com/imwsl90/status/2125793836857499887
 
-https://x.com/SeanchenZ/status/2125793439967310276
 
 https://eqn.news/
 
-https://x.com/alacheng/status/2125537485400821860
 
 https://github.com/PlatformRelay/Kubernetes-Workshop
 
@@ -195,17 +144,11 @@ DuckDB 的性能之前没什么概念，今天正好有个 excel 的分析需求
 
 顺便测了下 pandas 需要 10 秒左右，差距太大了！可以被称为数据分析领域的 sqlite!
 
-https://x.com/Jerry_fsy/status/2125565525875183811
 
-https://x.com/alacheng/status/2125506021682491684
 
-https://x.com/Zen_with_AI/status/2125272223724585137
 
-https://x.com/yifanxu_ephai/status/2125473409715097754
 
-https://x.com/Zen_with_AI/status/2125464243814482331
 
-https://x.com/Charles77xixi/status/2125183648748187696
 
 2026 年，工业预测性维护正从“异常检测 + 阈值告警”，进化成会推理、会开单的 AI 智能体。
 
@@ -223,7 +166,6 @@ https://x.com/Charles77xixi/status/2125183648748187696
 工业 AI 智能体不是更聪明的聊天机器人，而是“模型算得准 + 大模型想得全 + 人把关兜底”的工程系统。
 
 
-https://x.com/SixOnWallSt/status/2071244779938275541
 
 以往部署工业机械臂，需要工程师调两周 ROS、标定逆运动学与示教点位。
 现在的具身系统正在击穿这个门槛：
@@ -231,10 +173,8 @@ https://x.com/SixOnWallSt/status/2071244779938275541
 开箱即用的物理自动化正在落地
 
 
-https://x.com/QingQ77/status/2056029473511002177
 
 
-https://x.com/ricouii/status/2125144828589887743
 
 一套生产级的开源水培自动化控制系统，填补业余 DIY 装置和昂贵工业自动化之间的差距，支持 ESP32 硬件、MQTT 遥测和实时 Web 仪表板。
 
@@ -243,7 +183,6 @@ https://github.com/40rbidd3n/Hydro0x01
 HydroponicOne 是水培种植的 IoT 全套方案。ESP32 负责读 pH、EC、水位、温湿度这些传感器数据，走加密 MQTT 送到 Fastify 后端，React 前端通过 WebSocket 实时刷新。存数据用 PostgreSQL 管配置、InfluxDB 管时序数据。固件升级走 RSA 签名 OTA，安全可靠。项目不光有代码，还给了 PCB 设计、3D 打印外壳和接线图，能直接对接 Home Assistant 和 Telegram 告警。
 
 
-https://x.com/knowledgefxg/status/1757396007535407560
 
 如果机器人替代了 100 名工人，工厂省下来的工资，最后会去哪？
 
@@ -446,17 +385,11 @@ Deelu179242
 
 ​免责声明 ：本文基于公开信息进行梳理，内容仅供学习参考，不构成任何投资建议或依据
 
-https://x.com/ricouii/status/2125144828589887743
 
-https://x.com/Jackywine/status/2125427262405358045
 
-https://x.com/Magnum2041528/status/2125443494890082358
 
-https://x.com/shao__meng/status/2125433198389891545
 
-https://x.com/Zen_with_AI/status/2125425192461861309
 
-https://x.com/chasen_liao/status/2125425109142032892
 
 Daily English Chunks from Tech X
 
@@ -558,14 +491,11 @@ We need to take API latency into account.
 我昨天设计了 make skill ， 和偷了 poteto 的 correct 来做事后矫正上下文的遵循性
 
 
-https://x.com/Huahuazo/status/2125206548771127600
 
 
 用上/reframe和/sharpen之后，想喝土豆姐的洗澡水了。
 
-https://x.com/ZacharyZhang/status/2125064752262955388
 
 https://byte-sized-algorithms.vercel.app/#/big-o/1
 
-https://x.com/vikingmute/status/2125223007023169851
 
