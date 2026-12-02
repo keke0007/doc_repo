@@ -1,0 +1,291 @@
+仔细读了一遍 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2，收获两个 prompt 。
+
+1/ This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.
+
+讲清楚代码归属，模型遇到问题会更主动，不会只报不修，同时改代码时也会更倾向代码复用，而不是只做最小改动。
+
+2/ Before you start, say in a line what you're about to do; brief updates while you work help the user follow along. Close with a short recap that stands on its own (what you found, what you did, and what's next), so a reader who only sees the last message has the full picture.
+
+当你想要在长任务时知道进展，可以加这一段。在此之前，我个人的做法是用 `/btw progress & plan` 看进展。
+
+https://github.com/emilkowalski/skills
+
+https://x.com/oooodjdjd/status/2127990013329818082
+
+
+https://x.com/guyingjie129/status/2128042370411462789
+
+
+2万家中小企业，要集体用上AI了。
+
+工信部今天发布“智赋万企”通知，目标到2028年底：办1000场供需对接活动，累计服务2万家中小企业，开发1000个工业智能体，推广1000个典型场景。
+
+官方的打法叫“四千工程”，对接、智能体、场景、培育企业四条线一起推，瞄准的就是经营、生产、研发这些中小企业的核心环节。
+
+对做AI应用的人来说，这波是实打实的增量：1000场对接会就是1000次见客户的机会，以前难啃的中小企业市场，开始有人搭台了。
+
+做AI应用的你，会去接中小企业的单，还是继续盯着大客户？
+
+https://x.com/xiaobobo0713/status/2127994516854423657
+
+https://x.com/yiyirats/status/2128042233525907679
+
+https://x.com/chun_wang35417/status/2127739360837836842
+
+观察到最近的几个 Vibe Coding 范式的变化 👇
+
+1. Pstack  > Superpowers，越来越多人开始使用 Pstack
+2. 代码既是事实，不要让 ADR 充斥你的仓库，及时更新ADR
+3. 不要有注释，过时的注释只会害了你
+4. 建立Loop 或者自动化的过程，就是建立一个相信 Agent 的过程，没有通用范式，只有耐心指导
+5. 御三家：Claude > Gemini >> GPT，Gemini 更适合国人体质
+
+
+https://x.com/hualulinyun/status/2128012858827145623
+
+https://x.com/Tao100086/status/2128029929543807285
+
+https://x.com/Suercha007/status/2128024397059670499
+
+https://x.com/syunnng2/status/2127990720065904998
+
+土豆姐 pstack 的 skill 太好用了，用 reframe 来把我的模糊需求进行系统性分析，
+
+分析完成之后，用 sharpen 转化成专家语言，然后推进实现。
+
+确定的需求也可以直接 sharpen，
+
+在后端、架构这一块能减轻大量的活，而且比自己嘴喷提示词更舒服完善，好用爱用必用
+
+https://x.com/facaishijia/status/2127999451747045415
+
+在未来电气自动化就是最好的岗位！
+
+给你们透个底，电气自动化岗位的真实薪资：
+
+1. 只会接线的电工，工资一般在4000~5000；
+2. 会看图纸、会配柜的，工资大概是在6000-8000；
+3. 会调PLC程序的、会调变频器的，工资大概是8000到1.2w；
+4. 会写整线程序调伺服，1.5w起步的；
+5. 如果说你现在还愿意做出差，去售后做调试的话，加上各种餐补、住宿、交通啊，这种你一个月基本上可以落1.5w以上。
+
+https://x.com/Edison_aware/status/2128014506366550262
+
+https://x.com/HavenZhao/status/2127939557350158618
+
+https://x.com/shao__meng/status/2127950527266959466
+
+https://x.com/shao__meng/status/2127955026308178239
+
+https://x.com/Tao100086/status/2127957367358914664
+
+AI 已经开始写 PLC 程序、生成上位机、用 Skill 驱动 Simulink，甚至辅助画 PCB 和机械设计了。
+
+每次聊到工程师会不会失业，总有人安慰：“AI 干完活还得靠人去审，放心。”
+
+把 AI 目前的能力不足当成自己的护城河，其实挺危险的。审查的工作迟早也能交给 AI，真正该警醒的是：我们引以为傲的很多设计，AI 很快就能搞定。
+
+更讽刺的是，我们做工业自动化的，天天都在把别人的工作自动化，怎么轮到自动化自己时，反而抵触了？
+
+AI 时代能留下来的，从来不是死守着“AI 学不会的技术”的人，而是敢于不断把现有工作交给 AI、腾出手去啃更硬骨头的工程师。
+
+这是一场没有尽头的猫捉老鼠游戏，关键看你有没有继续玩下去的觉悟。
+
+https://x.com/Curingieul/status/2127572267043598800
+
+https://x.com/CommunismHaruh1/status/2127799409719316766
+
+https://github.com/VectifyAI/OpenKB
+
+https://x.com/Zen_with_AI/status/2127823080403980327
+
+据说 X 英文区的收益是中文区的 5 倍。
+
+怎么让 X 算法彻底把你推向英文区？
+
+1，推荐内容语言：只勾选 English（很重要）
+2，国家/地区：设置为 United States
+3，趋势定位：关闭当前位置，手动选择 United States
+4，算法驯化：
+搜索时加上 lang:en 后缀。
+多关注、点赞、评论英文账号，增加英文内容互动。
+刷到中文帖子就点「不感兴趣」。
+
+坚持操作一段时间，让算法重新认识你的兴趣，信息流慢慢就会变成英文内容。
+
+连 MATLAB、Simulink 这么专业的工程软件，都在积极拥抱 Agent 了。
+
+通过 MCP 向 Claude Code、Codex 等开放计算、建模、仿真和测试能力，还提供了 100 多个专业领域的 Skill。
+
+真正拥有核心技术壁垒的软件厂商都在主动开放自己的能力，那些技术壁垒没那么高的传统软件厂商，更应该积极拥抱 AI。
+
+分享一个非常实用的 Prompt 小技巧：在提示词中加入「empirical」或「empirically」，有时候效果堪比开挂。
+
+• Be empirical（以实证为依据）
+• Prove empirically（通过实验证明）
+• Don't assume. Test it.（不要假设，实际测试）
+
+尤其是在使用 Coding Agent 时，这类指令能促使模型主动运行代码、设计实验、验证假设，而不是一本正经地进行纸上谈兵。
+
+让 AI 少一点「我认为」，多一点「我验证过」
+
+https://x.com/kqyno7/status/2127422358965412341
+
+https://x.com/xiaomovps/status/2127751065521315956
+
+https://x.com/JetSquirrel2048/status/2127747438593331365
+
+https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/
+
+
+https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/download/
+
+https://juejin.cn/post/7540129382540034111
+
+
+https://hutusi.com/articles/the-history-of-neural-networks
+
+https://zh.d2l.ai/
+
+https://github.com/yetrun/general-deep-learning
+
+https://x.com/ai_suxiaole/status/2127662732941857211
+
+以前在工厂里调一台工业机器人，得靠工程师抱着笨重的示教器，一点点测坐标、掰角度、教轨迹。
+
+现在，连最传统的工业机器人巨头发那科，都开始试点“直接动嘴指挥”了。
+
+近日发那科相关负责人透露，团队今年已经开始试点“语音生成轨迹”——只需要用语音告知安装目标位置，机器人就能自动规划后续的运动步骤。同时，他们还展示了自家 5000 台机器人、30 天无人值守的“机器人造机器人”样本。
+
+从早年的“机器视觉”，到“力控感知”，再到如今的“信息化与智能化”，工业机器人的演进方向其实很明确：先把“指挥机器干活”的编程门槛打下来。
+
+当然，这目前只是试点，工厂对安全红线和产线节拍的要求极高，远没到“随口说两句就能直接量产”的地步。
+
+但趋势已经摆在眼前：当写程序、调轨迹越来越像“提需求”，你觉得未来工厂里，最先被重塑的是只会机械示教的初级调试员，还是产线上的普通操作工
+
+https://x.com/bitmeowAI/status/2127680465750643052
+
+https://x.com/Suercha007/status/2127710087196418283
+
+今年跟不少做企业级智能体落地的同行交流，大家越来越达成一个共识：给 Agent 堆越复杂的编排脚手架和多角色路由，线上排查故障的成本就呈指数级往上升。
+
+真正把项目稳稳交付出来的团队，反而在做减法——能用确定性规则和传统代码两行写死的逻辑，绝不交给大模型去概率推理；模型只接手最核心的语义理解与非结构化信息提取。
+
+在工程世界里，确定性永远是第一生产力。
+
+https://x.com/xiaomanhedy/status/2127581730341351614
+
+https://x.com/boooogifq/status/2127714776101134579
+
+
+https://x.com/Tao100086/status/2127671985564160370
+
+
+https://x.com/Suercha007/status/2127701495454015622
+
+最近在思考本体产品问题：
+
+随着大模型能力越来越强，企业本体平台的哪些功能会被替代？
+
+自动建模、SQL生成、业务关系识别，这些能力很可能越来越便宜。
+
+但企业确认过的业务规则、数据权限、指标口径，以及业务动作的执行约束，仍然需要有人负责。
+
+做AI时代的软件产品，必须经常审视自己的功能到底有没有长期价值。
+
+考虑过大模型会替代你产品的哪些功能吗？如何应对呢？
+
+
+https://x.com/HavenZhao/status/2127631023907205322
+
+https://x.com/CommunismHaruh1/status/2127670671497142386
+
+
+大家的简历不要写太多的玩具项目啊，以Agent岗位为例，以下几个都是坑。
+
+一、向量库写 Chroma 或者 FAISS，Demo 无所谓，写企业级项目尽量不要写。
+
+二、项目是 Coze 拖出来的。加几个节点调几个接口，做多复杂都看不出能力，没门槛，随便拉个人培训两天就会。
+
+三、拿 Ollama 部署当卖点。Ollama 是自己玩的东西，企业跑高并发用的是 vLLM。而且部署本来就不是 Agent 岗的活，你写上就是让面试官立刻往工程细节里问，答不上来自找麻烦。
+
+四、把写 Prompt、调 API 写成亮点。这是基本功，写上去只会显得你没别的可写，会调接口不叫能力。
+
+五、场景还是聊天机器人。客服、知识问答、天气助手、日历助手，Prompt 加 Workflow，没有业务逻辑。这类项目卖课的推了两年了，面试官一天看几十份。
+
+换成跟业务真耦合的：自动分析销售数据出报告、审核合同标风险、处理工单并调业务系统。这些场景会扯到数据处理和异常处理，显得你真做过这玩意
+
+
+Tern+ omp for company  .  Orca for Vibe
+
+他好像工作的时候都是开不同的Worktree，去跑代码，然后再选一个版本
+
+我本来不用Orca的。昨天看到一个老哥分享了他基于Orca bot 做的一整套自动化vibe 。我又发现这可能是一个长期方案，就过来玩一玩
+
+和 GPT 在梦里聊到后端人才的特殊性。
+ 
+后端的人既非常不懂业务全貌，因为流程链路、用户体验都被前端和产品挡在前面了。里面有网关、缓存、消息队列，但他们只需要复制粘贴组件、调接口。
+ 
+然后后端的人又要经常和数据、架构打交道，但产品想的是用户流程，运营关心转化指标，天天要帮大家改表、修 SQL。
+ 
+导致这帮人既不贴近用户，又对产品交互没有很深刻的理解，真的是很割裂的技术人员群体。
+
+
+@wake哥的小迷弟~(¯▽¯~) 这是我昨天跟Agent聊了几个小时，讨论出来的结论：现在不同的终端、不同的Agent走的是不同的技术路线，其实都是在做都在做实验而已。没有说现在哪个工具是最好的，但肯定有不同场景的最佳实践
+
+如果我们在维护一个非常商业级的大项目，就需要关注具体的数据建模、系统设计；其实普通的终端开几个Table就够了
+
+https://x.com/WakeC5
+
+
+https://github.com/JuneYaooo/rea-video
+
+有一套编排 CLI skill， 用 bot 操作他们自动开其它 harness session 来干
+
+https://x.com/qiwihuix/status/2127614348478812626
+
+
+https://x.com/alacheng/status/2127608878292435180
+
+
+西门子正在为超过 12 万款硬件产品做机器可读的标准化档案，好让软件和 AI 直接读取产品信息。 
+
+设备型号动辄十几万种，参数还散在 PDF 里，不先整理成机器能读的格式，模型再聪明，进了车间也看不懂。新设备好标准化，更难的是跑了十几年、图纸都找不全的老产线。
+
+
+https://x.com/Zen_with_AI/status/2127598155068027252
+
+
+https://x.com/Suercha007/status/2127589192414953613
+
+
+科学与工程的艺术
+
+
+英伟达开源的ontology
+
+
+我们直接包系统原生接口到mcp中，走业务逻辑鉴权。原有的功能权限、数据权限、字段权限全部保留，在mcp侧严格控制，agent拉取全量数据走duckdb做sql查询。或者拉数据后落盘json，走沙箱py计算。最后出html报表。测试同学要针对每一个字段数据口径编写提示词进行测试，目前已经上了某国企生产环境
+
+
+https://x.com/ReynoldDai/status/2116430922790953250
+
+
+https://x.com/AIGrowWorks/status/2127363763032453239
+
+https://x.com/arui_kisi/status/2127400248721211464
+
+https://x.com/aoteman1can/status/2127288013906420216
+
+
+https://x.com/fngly343149/status/2127382212333183422
+
+
+https://x.com/hgg1668/status/2127367034740818289
+
+https://x.com/CommunismHaruh1/status/2127394561760919569
+
+
+https://x.com/dahaozi130/status/2127411883322081325
+
+
