@@ -1,0 +1,259 @@
+https://x.com/UPing123zzz/status/2129095290397577401
+
+https://github.com/linjiejim/ohmwork
+
+https://x.com/IntimacyLabX/status/2129079296241369539
+
+https://onevcat.com/2026/12/surviving-large-codebases-1/
+
+https://x.com/Ding2048/status/2129007609072239070
+
+https://x.com/facaishijia/status/2128936461714235883
+
+https://x.com/CopperForgeAI/status/2128982143997255800
+
+现在每天一半时间都在终端里和 Coding Agent、Git 仓库和服务器日志打交道，原生老命令行用起来又慢又难找历史。装上这 5 个极轻开源小神器，体感直接升维：
+
+1、ripgrep（rg）：毫秒级全仓文本搜索，自动跳过 node_modules 和 .git，人用着飞快，Claude Code 和 Codex 底层也全靠它。
+
+2、fzf（模糊查找神器）：按一下快捷键瞬间模糊搜几千条历史命令、文件路径和 Git 分支，再也不用死记硬背长命令。
+
+3、zoxide：智能目录跳转，记住你最常去的十几个项目目录，敲两三个字母一秒直达，彻底告别一路打 cd ../../。
+
+4、lazygit：终端里的可视化 Git 面板，看 Diff、按行暂存代码、交互式变基和解冲突全靠单键搞定，比记一堆晦涩 Git 参数舒服十倍。
+
+5、bat：带语法高亮、行号和 Git 变更标记的现代 cat 替代品，终端里随手看配置文件赏心悦目。
+
+花十分钟配好这套终端底座，未来五年每天都在默默给你省时间。
+
+https://x.com/Liz_LizLi/status/2128895069113749518
+
+https://x.com/PBDXLB/status/2128723473283608841
+
+卧槽，英文区博主是真的毫无保留分享啊！！
+
+原文作者Greg Isenberg 分享了一套超级实用的个人 Agent 系统搭建方案，
+
+核心是建立一个独立于模型的 brain/ 目录：
+
+AGENTS.md：全局工作规则
+me.md：个人背景与决策方式
+voice.md：个人表达风格
+facts.md：已确认的事实
+decisions.md：历史决策及原因
+taste.md：审美与质量标准
+inbox.md：日常灵感收集
+people/：人际关系档案
+projects/：项目上下文
+skills/：可复用工作技能
+evals/：质量评估体系
+briefs/：待执行任务
+
+白天让多个 Agent 并行干活，晚上自动复盘当天的错误和反馈，提出 Memory 和 Skills 的优化建议！
+
+所有核心资产都保存在本地文件里，通过 Git 管理版本，
+以后无论换 Claude、GPT 还是 Gemini，都可以继承这套系统。
+
+原文附带完整的搭建 Prompt，赶紧收藏丢给你的Agent搭起来吧
+
+https://x.com/YsfPPoc/status/2128846785036812743
+
+https://x.com/CommunismHaruh1/status/2128853485974323591
+
+Just installed some new skills from pstack.
+
+/bro
+/how
+/interrogate
+/reframe
+/sharpen
+/technical-writing
+/why
+
+here's a prompt you can try
+
+Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
+
+1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+   - Restates code or types (delete)
+   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+   - Irreducible judgment call (candidate to keep, only if concise)
+
+2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
+
+3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+     - A: full current instructions/skills
+     - B: domain-only instructions
+     - C: minimal root instructions only (0 skills/extra docs)
+   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+
+4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
+
+
+https://x.com/CommunismHaruh1/status/2128827212845789640
+
+鉴于软件行业已处于密不发丧的状态，我建议所有未来的通信类人才，直接去深圳，做软硬件一体的项目。连法国人都知道，法国一月不如深圳一日。供应链、产业集群，都在珠三角。甚至客户都会跑来珠三角。卖货的事情，交给长三角的自媒体吧。哈哈哈
+
+
+以前在大型工厂，工程师操作专业排产和仿真软件，光培训就得大半年。
+
+工业巨头艾默生直接把 AI 智能体塞进了核心软件里，工程师用大白话聊天就能搞定复杂的生产规划。以后管工厂，可能真就像发微信一样简单了。
+
+你觉得这种交互方式，会先让软件变好用，还是先让老工程师的经验贬值？
+
+https://x.com/CommunismHaruh1/status/2128812302317367390
+
+@wake🦉 我在团队里面推了 https://github.com/croffasia/itsaplan 这个  我感觉还挺好用的 轻量级 然后 AI驱动
+
+https://x.com/L574222968147/status/2128749813802119677
+
+https://x.com/CommunismHaruh1/status/2128679886218998242
+
+
+学了机器学习工程，你就不会再失业：
+
+第 1 阶段：张量数学与 PyTorch 底层
+自定义自动求导、CUDA 显存层级、混合精度训练（BF16/FP8）、步长计算、算子融合。
+
+第 2 阶段：数据清洗与合成管线
+MinHash 去重、进化式提示、领域加权、缩放定律、验证器过滤的合成样本。
+
+第 3 阶段：PEFT 与模型合并
+LoRA、QLoRA、DoRA、低秩数学、模型合并（SLERP、TIES），在消费级显卡上适配前沿模型能力。
+
+第 4 阶段：对齐与偏好优化
+DPO、KTO、ORPO、奖励建模、拒绝采样、缓解奖励作弊、行为分布偏移。
+
+第 5 阶段：分布式训练与 3D 并行
+DeepSpeed ZeRO-3、FSDP、张量/流水线/数据并行、NCCL 通信原语、梯度检查点。
+
+第 6 阶段：高级架构（超越稠密 Transformer）
+混合专家（MoE）路由、状态空间模型（Mamba/S4）、分组查询注意力（GQA）、线性注意力。
+
+第 7 阶段：多模态融合与自定义嵌入
+视觉编码器（SigLIP）、交叉注意力机制、音频分词、为垂直领域微调对比嵌入模型。
+
+第 8 阶段：评估驱动开发与红队测试
+污染检测、动态评估框架、对抗鲁棒性、自动化红队、LLM 作为评委的校准。
+
+第 9 阶段：推理物理与量化
+KV 缓存量化、投机解码兼容性、RoPE 缩放、注意力汇、AWQ/GPTQ 校准。
+
+第 10 阶段：MLOps 与实验追踪
+Weights & Biases（W&B）、Ray 集群、自动化超参搜索、数据集版本管理、可复现管线。
+
+第 11 阶段：生产服务与路由
+vLLM/SGLang、TensorRT-LLM、连续批处理、语义路由、基于复杂度的模型级联、边缘部署（MLX）。
+
+第 12 阶段：开源与作品集
+在 HuggingFace 上发布微调模型、写严谨的模型卡、复现 Arxiv 论文、公开拆解基准测试。
+
+把 12 个阶段都懂一遍，不如能把一个模型从原始数据做到稳定上线。一个可复现的端到端项目，比一长串工具清单更能证明深度。
+
+https://x.com/Ding2048/status/2128754075051393380
+
+https://x.com/XiaotiaoWang/status/2128690813148524595
+
+https://x.com/jiangding01/status/2128497770457952381
+
+https://x.com/TommyLin777/status/2128463761514066207
+
+https://x.com/savvy_luvvvv/status/2128518623056499095
+
+https://x.com/Pluvio9yte/status/2128488283781116005
+
+https://x.com/TommyLin777/status/2128516609199464638
+
+https://x.com/sunyuzheng/status/2128536833466532063
+
+https://x.com/CY160909/status/2128287851993329906
+
+https://x.com/robotbird01/status/2128525463580717487
+
+ou
+Following
+费曼输出群
+
+posted
+Your Home Timeline
+Shengshenlan
+@zhu_lan42791
+·
+7h
+#X直聘
+今天突然收到裁员通知，年底节奏有点猝不及防（emo中）。
+
+我目前主要做AI Agent 后端开发，做过类似dify编排中台、RAG 与知识库治理，也从零折腾过超长标书智能体和昇腾 NPU 上的模型部署与微调。
+Show more
+
+Boosted by Grok
+Grok Build
+
+@build
+Today, Cursor becomes Grok Build.
+
+We also rewrote it from scratch. It’s 3-10x faster and uses less memory.
+Show more
+
+行云流水
+@wushanyunyu1
+·
+22h
+老黄在听证会上的表现，堪称当代“表演型人格”的巅峰之作。明明和人家丈夫把酒言欢十余载，连这段露水情缘的牵线人都是共同熟人康伟，结果一到关键时刻，却眼神清澈地表示“不知道她有丈夫”。这哪是记忆力衰退，分明是选择性失忆症在听证会现场突发，顺便还附赠了一套精湛的“无辜者演技”。
+
+说到底，还是老黄的心理素质不过关，段位太低。既然敢在熟人圈的眼皮底下玩火，事发后却连一句“知道又怎样”的硬气话都憋不出来，非要往自己脸上贴“不知情”的遮羞布。这种既想占尽便宜、又想在道德审判席上立纯洁牌坊的做派，实在是把“既要又要”演绎得淋漓尽致。
+
+其实，法律条文里也没白纸黑字写着“禁止与有夫之妇发生关系”，大不了就是私德有亏、风流成性罢了。老黄要是真有几分江湖豪气，大可拍着胸脯承认：“没错，就是知道，可那又如何？男欢女爱、情难自禁，规则算个屁！”这样虽然挨骂，好歹算条敢作敢当的汉子，不至于让人看扁。
+
+偏偏他选了最窝囊的一种回应方式——把在座所有人都当成三岁小孩来糊弄。十多年的交情说忘就忘，中间人康伟成了隐形人，唯独那“三四次”的细节记得门儿清。这种掩耳盗铃式的辩解，不仅没能洗白自己，反而把心虚和怯懦写满了整张脸。
+
+敢做不敢当，事后装无辜，老黄这出戏，演得既不体面，也不高明。与其在听证会上费尽心机演一个“误入歧途的傻白甜”，不如回去好好练练胆量——毕竟，连自己的风流账都不敢认的人，实在配不上这出闹剧的排面。
+SI Axiom
+@SIAxiom
+·
+18h
+一句话，让你的 Codex 拥有跨项目的永久记忆。
+
+只需要给 Codex 下达这样一条指令：
+
+帮我搭建一个 Obsidian 知识库，作为 Codex 的跨项目长期记忆系统，将我长期以来的决策、行为、习惯、偏好、项目经验及重要细节，系统化地归档至知识库中。
+
+最重要的是，建立一套自动维护机制：
+
+* 每日更新： 每天晚上 10 点左右，整理当日所有可访问的项目沟通记录，提取关键信息并同步至 Obsidian 知识库。
+
+* 每周复盘： 每周进行一次知识库整理，沉淀项目经验、合并重复信息、更新过时内容，减少冗余读取，提高检索效率。
+
+* 跨项目调用： 在开启新项目或新会话时，按需检索相关记忆，避免重复沟通和重复交代背景。
+
+从此，让记忆不再局限于单次对话，让经验不再随着会话结束而丢失。
+
+让 Codex 拥有一个能够持续积累、自我整理、不断完善的外置大脑。
+
+https://x.com/zhu_lan42791/status/2128525791126499767
+
+家里放着一台大内存 Mac 或 Windows 显卡机，出门只背轻薄本甚至拿手机监控 Agent，配齐这 4 件几乎零配置成本：
+
+1、Tailscale：基于 WireGuard 的零配置内网穿透，手机、笔记本和家里主机装完自动组成加密局域网，告别折腾公网 IP。
+
+2、SSH + tmux：断网重连永不丢现场的终端组合，出门在外手机连回家里主机随时看长跑任务日志和接管会话。
+
+3、Sunshine + Moonlight：开源超低延迟远程串流桌面，在外网连回家里 Windows 显卡机调图形界面像操作本机一样顺滑。
+
+4、T3 Code / Orca 远程模式：专门为多 Coding Agent 设计的远程控制面，直接把重活挂在家里机器跑，手机点两下就能审 diff。
+
+算力和长跑任务留在家里插电机器上，随身设备只负责轻薄待机和随时做决策，这是目前最舒服的个人工程形态
+
+
+https://github.com/ZJU-LLMs/Foundations-of-LLMs
+
+https://x.com/PMbackttfuture/status/2128285946378592550
+
+https://x.com/lesliedqbb/status/2128457212523941981
+
+https://x.com/Ding2048/status/2128460621415059858
+
