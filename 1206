@@ -1,0 +1,251 @@
+https://m.thepaper.cn/newsDetail_forward_34584374
+
+https://x.com/IntimacyLabX/status/2128102575853699200
+
+NumPy = Numerical computing
+Pandas = Data manipulation
+Scikit-learn = Traditional ML
+PyTorch = Deep Learning
+Hugging Face = Pretrained AI models
+LangChain = LLM application development
+
+Learning order:
+
+NumPy → Pandas → Scikit-learn → PyTorch → Hugging Face → LangChain.
+
+Learn the fundamentals before building AI applications.
+
+
+https://x.com/YsfPPoc/status/2129509512470261778
+
+https://x.com/e_opore/status/2129460148229792143
+
+https://x.com/YsfPPoc/status/2129534818518245627
+
+https://x.com/fngly343149/status/2129544373595709794
+
+https://x.com/dahaozi130/status/2129540410485670187
+
+https://x.com/jasonbuildai/status/2129408591459426755
+
+https://x.com/rwayne/status/2129542912577028537
+
+https://x.com/TommyLin777/status/2129526010567635435
+
+https://x.com/XuShifu100/status/2129380320709603794
+
+https://x.com/TommyLin777/status/2129549666500890675
+
+https://x.com/VersunPan/status/2129404508166119450
+
+https://x.com/Maxdkhye/status/2129530802279157978
+
+https://x.com/alacheng/status/2129538336746541129
+
+https://x.com/TigerTide1024/status/2129542554903560219
+
+https://x.com/jasonbuildai/status/2129495172031647916
+
+https://t.me/kuaisou00bot
+
+https://x.com/TommyLin777/status/2129455042818449876
+
+https://x.com/christmas52077/status/2129372778125992105
+
+https://x.com/TommyLin777/status/2129499586498842984
+
+https://x.com/wuyi_ai/status/2129477189011685872
+
+地点：深圳南山西丽
+
+内容：基于通讯协议，利用 Codex 、Claud Code 、国内的 AI 助手 对 AI 硬件进行编程，
+硬件包括：
+1.拼豆板。
+2.录音卡。
+3.AI 眼镜。
+4.电子吧唧。
+5.像素屏。
+6.蓝牙跳单。
+7.AI 双目。
+8.AI 拍学机。
+9.AI 学习宝。
+时间：周末中的一天，周 6 或是周日。
+人数：每期限定 10 人。
+费用：199 ，学习完成感觉硬件有帮助，可以成本价购买 1 个。
+另外：TypePHP 正式开源第一周：已获得 1.2k Star ，登上 Laravel News 头条
+https://github.com/swoole/typephp/
+
+
+周日不用早八 ☀️
+
+今天给学电子的兄弟上点硬货
+全是硬件 + AI 👇
+
+📐 Altium 让 AI 画板 + 选 MCU
+🔬 逻辑分析仪、示波器 官方接 AI
+🧪 Multisim 出实验报告 / Origin 画论文图
+🔌 Keil 编译烧录调试 一条龙
+⚡ Altera 的 FPGA AI 助手
+
+https://x.com/TommyLin777/status/2129171675958878481
+
+https://x.com/TommyLin777/status/2129221252409598330
+
+项目里几十条核心提示词全硬编码在业务代码里，改两个字还得重新发版走 CI，维护起来极痛苦。做提示词版本管理与灰度回滚看这 4 个工具：
+
+1、Langfuse：开源自托管，支持线上热更新提示词版本并自带客户端缓存，零额外延迟。
+
+2、Agenta：专为产品和工程协作设计，改完提示词能立刻跑历史测试集对比效果再发版。
+
+3、Braintrust：把提示词版本、线上日志和评分绑定在一起，哪版掉分一键回滚。
+
+4、Git + Promptfoo：极简极客路线，提示词放独立 Markdown 文件走 Git 版本控制，提交时自动跑测。
+
+把提示词当成配置资产管起来，迭代速度至少快三倍。
+
+https://x.com/w216144812/status/2129434928136011936
+
+《数值分析（第十版）》（Numerical Analysis）
+1981 年首版至今已 45 年的常青专著。
+
+本书涵盖误差分析、算法与收敛性、二分法、Newton 法、插值与多项式逼近、数值微积分、线性方程组、矩阵代数、逼近论、近似特征值，直至常微分方程初值、边值问题与偏微分方程数值解。日常配合计算机代数系统（CAS）做符号计算，验算导数与精确解事半功倍。
+
+打通数学与计算机科学不知从何入手时，切入《Numerical Analysis》与《Probability and Statistics》，用应用反推所需的数学分支，最有效。
+
+把这两门放在一起看，它们正是“数学 + 计算机”的最佳双切入点：
+前者负责“确定性连续世界”的离散逼近，后者负责“不确定性随机世界”的量化建模。
+
+《数值分析》帮你打通科学计算、物理仿真（FEA/CFD）、计算机图形学与底层优化器的任督二脉；
+《概率与统计》帮你握住人工智能（大模型/强化学习）、量化金融（风控/Alpha 因子）与数据科学的底层密码。
+
+这两门课合在一起，几乎覆盖了当今所有计算密集型前沿领域的数学地基
+
+https://x.com/Michaelzsguo/status/2129381953929363749
+
+https://x.com/shao__meng/status/2129398675290173832
+
+https://x.com/Tao100086/status/2129398755099353545
+
+https://x.com/w216144812/status/2129109971895996570
+
+obsidian 多vault + 官方sync做知识库
+结合headless agent操作的感受是如何
+有没有人知道
+
+https://x.com/Huahuazo/status/2129239624111296882
+
+1- 一定要有日志系统
+2- 一定要对任务建立Eval
+
+这是你用Agent挑战专业团队的依据
+
+最新三个OpenAI面试第二题：
+
+② Streaming Entropy
+OpenAI MLE 电面，60 分钟，同场第二题。
+
+给定一组 logits，计算 softmax 分布的熵：
+
+[
+H=-\sum_i p_i\log p_i
+]
+分四部分：常规前向、数值稳定前向、在线常规计算、在线稳定单遍计算。
+核心思路：
+
+直接计算 exp(logits) 可能溢出。稳定版先减去最大值，再利用 log-sum-exp 计算，避免数值溢出。
+
+在线版不保存全部 logits，而是维护运行中的最大值和统计量。遇到新元素导致最大值变化时，先更新最大值，再按 (\exp(m_{\text{old}}-m_{\text{new}})) 对旧统计量重新缩放。计算熵还需要维护加权和，最终即可单遍得到结果。
+
+这和 Online Softmax、FlashAttention 中的动态 rescaling 是同一套思想：用少量运行状态，完成数值稳定的流式计算。
+
+
+最新三个openAI面试第三题：
+
+③ Real-Time Multiplayer Typing Competition
+
+OpenAI Staff 系统设计：实时多人打字比赛，同场打同一段文字，互相实时看到进度和失误，打错罚停一阵。7 parts：匹配建场、同步开赛、实时进度/失误更新、失误罚停、重复/乱序消息、断连重连、扩展与防作弊。思路：状态同步题，服务端说了算，客户端只上报按键；开赛由服务器统一发 start 信号对齐；进度用增量事件推 + 定期全量快照纠偏；乱序/重复靠序列号 + 幂等；断连靠快照恢复；防作弊在服务端校验输入节奏。
+
+
+https://x.com/SuSu698822/status/2129324740066378123
+
+最新的三个OpenAI 面试题：
+
+ ① OpenAI MLE 电面：矩阵 Prefix Products
+
+75 分钟，分四部分。
+
+给定一组 (n) 个方阵 (M_i)，计算前缀乘积：
+
+[
+P_i=M_0M_1\cdots M_i
+]
+1. In-place 前向计算
+从左到右遍历，利用 (P_i=P_{i-1}M_i) 更新结果，考察矩阵运算和原地操作。
+
+2. Autograd 为什么失效？
+
+In-place 修改可能覆盖反向传播需要的中间值，破坏计算图。改用 out-of-place，保存每一步的 (P_i)。
+
+3. 手写反向传播
+
+根据链式法则推导梯度：既要计算每个 (M_i) 的梯度，也要把梯度向前传递并累加。
+
+4. Hillis–Steele Scan 并行化
+
+利用矩阵乘法的结合律，按间隔 1、2、4、8 分层合并，实现并行前向和反向。
+
+核心考点： 从串行矩阵运算，到 Autograd、梯度推导，再到 Parallel Scan。串行深度 (O(n))，并行深度可降至 (O(\log n))，但 HS Scan 的总工作量是 (O(n\log n))。
+
+https://x.com/TENPHOENIX2018/status/2129232073689026857
+
+中国的长鑫存储（CXMT）正在疯狂招聘AI工程师。
+不需要你懂半导体行业，也不需要你懂内存条生产的工艺细节。
+只需要研究好一件事：怎么把大模型和agent，部署和运用到工厂的研发和生产环境里。
+包括用AI分析良率异常的原因、进行智能排产调度、识别有缺陷的产品、分析生产数据、建立知识库和RAG系统，从而帮助工厂更好的进行生产。
+这条路一旦跑通，以后中国存储，就不用看韩国脸色了。
+
+https://wanshutiaoyi.com/
+
+https://github.com/heartleo/zlib
+
+https://github.com/echohive42/AI-reads-books-page-by-page
+
+https://github.com/jbiaojerry/ebook-treasure-chest
+
+https://github.com/inventree/InvenTree
+
+https://x.com/Ding2048/status/2129195517611815011
+
+https://x.com/UPing123zzz/status/2129140134302068740
+
+https://github.com/sorrycc/skills
+
+recommended reading.
+
+比较感兴趣的是其中聊到的 skill 评测方法。拿下午刚写的 /ambition 试了下，按照定好的评分标准，llm judge 的评分提升了不少。
+
+全文如下：审计本仓库中所有面向智能体的非结构化文本（AGENTS.md、skills、cursor 规则、架构/规范类 Markdown 文档），并尽可能用可执行代码、类型、lint 规则和测试替换它们。然后用实证证明，哪些文本确实值得占用上下文窗口。
+
+1. 盘点：列出每一份文档、规则和技能文件及其字节大小，并将每条陈述归类为：
+   - 重复代码或类型中已有的内容（删除）
+   - 可通过机制强制执行（转化为 linter 规则、编译器检查、带类型的 API 或测试，然后删除相关文字）
+   - 无法进一步简化的判断性内容（可考虑保留，但仅限简洁的内容）
+
+2. 精简并强制执行：先把可强制执行的规则移入 CI/lint/测试，删除失效的文字，并将根目录指令精简到仅保留自动化检查无法捕捉的内容。
+
+3. 在保留任何剩余指令/技能之前，先进行盲法消融评估：
+   - 从本仓库中挑选 1 到 2 个有代表性的真实任务，制定客观评分标准并进行压力测试。
+   - 运行前预先登记精简规则（例如：除非较大的文本集的中位数得分至少比较小的文本集高出 2 分，否则丢弃较大的文本集）。
+   - 在仅测试文本不同的干净提交上，为每个条件运行 3 次全新的独立重复实验：
+     - A：完整的当前指令/技能
+     - B：仅领域相关指令
+     - C：仅最简根目录指令（0 个技能/额外文档）
+   - 审计对话记录，检查是否存在信息泄露（核实哪些文件实际被打开，哪些只是放在系统提示词里）。
+   - 仅对盲化后的差异和构建产物评分（去掉分支名、SHA 和备注），使用独立的评判模型 + 自动化探测测试。
+
+4. 报告评分卡、哪些文档/技能从未被打开、额外文本在哪些地方造成了损害或带来了帮助，并删除所有未通过预先登记的精简规则的内容。将任何反复出现的失败模式转化为测试或 lint 规则，而不是新的文字。
+
+https://x.com/Re7_AI/status/2129102757449879856
+
+https://jellykit.site/
+
