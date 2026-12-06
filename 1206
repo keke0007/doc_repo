@@ -1,7 +1,5 @@
 https://m.thepaper.cn/newsDetail_forward_34584374
 
-https://x.com/IntimacyLabX/status/2128102575853699200
-
 NumPy = Numerical computing
 Pandas = Data manipulation
 Scikit-learn = Traditional ML
@@ -15,46 +13,7 @@ NumPy → Pandas → Scikit-learn → PyTorch → Hugging Face → LangChain.
 
 Learn the fundamentals before building AI applications.
 
-
-https://x.com/YsfPPoc/status/2129509512470261778
-
-https://x.com/e_opore/status/2129460148229792143
-
-https://x.com/YsfPPoc/status/2129534818518245627
-
-https://x.com/fngly343149/status/2129544373595709794
-
-https://x.com/dahaozi130/status/2129540410485670187
-
-https://x.com/jasonbuildai/status/2129408591459426755
-
-https://x.com/rwayne/status/2129542912577028537
-
-https://x.com/TommyLin777/status/2129526010567635435
-
-https://x.com/XuShifu100/status/2129380320709603794
-
-https://x.com/TommyLin777/status/2129549666500890675
-
-https://x.com/VersunPan/status/2129404508166119450
-
-https://x.com/Maxdkhye/status/2129530802279157978
-
-https://x.com/alacheng/status/2129538336746541129
-
-https://x.com/TigerTide1024/status/2129542554903560219
-
-https://x.com/jasonbuildai/status/2129495172031647916
-
 https://t.me/kuaisou00bot
-
-https://x.com/TommyLin777/status/2129455042818449876
-
-https://x.com/christmas52077/status/2129372778125992105
-
-https://x.com/TommyLin777/status/2129499586498842984
-
-https://x.com/wuyi_ai/status/2129477189011685872
 
 地点：深圳南山西丽
 
@@ -75,7 +34,6 @@ https://x.com/wuyi_ai/status/2129477189011685872
 另外：TypePHP 正式开源第一周：已获得 1.2k Star ，登上 Laravel News 头条
 https://github.com/swoole/typephp/
 
-
 周日不用早八 ☀️
 
 今天给学电子的兄弟上点硬货
@@ -86,10 +44,6 @@ https://github.com/swoole/typephp/
 🧪 Multisim 出实验报告 / Origin 画论文图
 🔌 Keil 编译烧录调试 一条龙
 ⚡ Altera 的 FPGA AI 助手
-
-https://x.com/TommyLin777/status/2129171675958878481
-
-https://x.com/TommyLin777/status/2129221252409598330
 
 项目里几十条核心提示词全硬编码在业务代码里，改两个字还得重新发版走 CI，维护起来极痛苦。做提示词版本管理与灰度回滚看这 4 个工具：
 
@@ -102,8 +56,6 @@ https://x.com/TommyLin777/status/2129221252409598330
 4、Git + Promptfoo：极简极客路线，提示词放独立 Markdown 文件走 Git 版本控制，提交时自动跑测。
 
 把提示词当成配置资产管起来，迭代速度至少快三倍。
-
-https://x.com/w216144812/status/2129434928136011936
 
 《数值分析（第十版）》（Numerical Analysis）
 1981 年首版至今已 45 年的常青专著。
@@ -120,19 +72,9 @@ https://x.com/w216144812/status/2129434928136011936
 
 这两门课合在一起，几乎覆盖了当今所有计算密集型前沿领域的数学地基
 
-https://x.com/Michaelzsguo/status/2129381953929363749
-
-https://x.com/shao__meng/status/2129398675290173832
-
-https://x.com/Tao100086/status/2129398755099353545
-
-https://x.com/w216144812/status/2129109971895996570
-
 obsidian 多vault + 官方sync做知识库
 结合headless agent操作的感受是如何
 有没有人知道
-
-https://x.com/Huahuazo/status/2129239624111296882
 
 1- 一定要有日志系统
 2- 一定要对任务建立Eval
@@ -158,15 +100,11 @@ H=-\sum_i p_i\log p_i
 
 这和 Online Softmax、FlashAttention 中的动态 rescaling 是同一套思想：用少量运行状态，完成数值稳定的流式计算。
 
-
 最新三个openAI面试第三题：
 
 ③ Real-Time Multiplayer Typing Competition
 
 OpenAI Staff 系统设计：实时多人打字比赛，同场打同一段文字，互相实时看到进度和失误，打错罚停一阵。7 parts：匹配建场、同步开赛、实时进度/失误更新、失误罚停、重复/乱序消息、断连重连、扩展与防作弊。思路：状态同步题，服务端说了算，客户端只上报按键；开赛由服务器统一发 start 信号对齐；进度用增量事件推 + 定期全量快照纠偏；乱序/重复靠序列号 + 幂等；断连靠快照恢复；防作弊在服务端校验输入节奏。
-
-
-https://x.com/SuSu698822/status/2129324740066378123
 
 最新的三个OpenAI 面试题：
 
@@ -196,8 +134,6 @@ In-place 修改可能覆盖反向传播需要的中间值，破坏计算图。�
 
 核心考点： 从串行矩阵运算，到 Autograd、梯度推导，再到 Parallel Scan。串行深度 (O(n))，并行深度可降至 (O(\log n))，但 HS Scan 的总工作量是 (O(n\log n))。
 
-https://x.com/TENPHOENIX2018/status/2129232073689026857
-
 中国的长鑫存储（CXMT）正在疯狂招聘AI工程师。
 不需要你懂半导体行业，也不需要你懂内存条生产的工艺细节。
 只需要研究好一件事：怎么把大模型和agent，部署和运用到工厂的研发和生产环境里。
@@ -213,10 +149,6 @@ https://github.com/echohive42/AI-reads-books-page-by-page
 https://github.com/jbiaojerry/ebook-treasure-chest
 
 https://github.com/inventree/InvenTree
-
-https://x.com/Ding2048/status/2129195517611815011
-
-https://x.com/UPing123zzz/status/2129140134302068740
 
 https://github.com/sorrycc/skills
 
@@ -245,7 +177,4 @@ recommended reading.
 
 4. 报告评分卡、哪些文档/技能从未被打开、额外文本在哪些地方造成了损害或带来了帮助，并删除所有未通过预先登记的精简规则的内容。将任何反复出现的失败模式转化为测试或 lint 规则，而不是新的文字。
 
-https://x.com/Re7_AI/status/2129102757449879856
-
 https://jellykit.site/
-
