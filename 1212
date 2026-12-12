@@ -25,3 +25,287 @@ https://x.com/xiaogaifun/status/2131564556057280728
 
 https://x.com/Suercha007/status/2131387433556291934
 
+https://x.com/XiaotiaoWang/status/2131549631226270111
+
+https://x.com/9hills/status/2131401565445799971
+
+https://x.com/HavenZhao/status/2131203816053719131
+
+https://x.com/lei74557606/status/2131322259453423788
+
+https://x.com/MadDonkey004/status/2131343237441085807
+
+https://x.com/XiaotiaoWang/status/2131256470348128460
+
+https://x.com/9hills/status/2131271976430035309
+
+https://x.com/fngly343149/status/2131244409476030822
+
+https://x.com/Ding2048/status/2131374519612772396
+
+https://x.com/xiangnong111/status/2131323608366764503
+
+https://x.com/zujingpgg/status/2131208761050268127
+
+社招有感（2）
+
+1. 聊到 AI 时，多往最近 X 上你个人比较熟悉的前沿上拐，很加分，体感是不主动追前沿、刷 X 的面试官认知落后一个 Q。
+
+2. 大厂涨幅一般都卡 30%，除非你有竞对大厂 Offer，初创带期权的大包他们也不太认。
+
+3. 即使是年底，机会也不少，而且推进速度很快，大概是愿意这会儿出来看的人较少，竞争少，总的来说外面没下雨。
+
+https://x.com/XiaotiaoWang/status/2131208667076923659
+
+https://x.com/kewangx/status/2131200680912474239
+
+https://x.com/kewangx/status/2131199622261670304
+
+Agent 框架
+Java ：      AgentScope，Spring AI，LangChain4j，Google ADK
+python ： LangChain，LangGraph
+GO：          Eino，LangChainGo，Google ADK Go
+ts/js：        LangChain.js，LangGraph.js
+你平时主要使用哪个框架？
+
+https://x.com/TigerTide1024/status/2130895558068015250
+
+https://x.com/wanliyao661/status/2131067517216919573
+
+https://x.com/niniSweet88/status/2130928664158282006
+
+https://x.com/kewangx/status/2131048235578060829
+
+产品发版前必须要 agent 做的事情：
+
+api 照抄 Stripe 版本控制策略，
+
+所有的对外接口、脚本、mcp 都要有固定的接口，同时内外只依赖一份协议，做好防呆，
+
+发布采用蓝绿部署，ci/cd 使用高性能的 infra（例如 tsrs），跳过不必要的检查， 避免发布时间过久拖累进度。
+
+每次发版自动 tag + 测试，用土豆姐的 0 规则全靠代码自己说来防呆运行。
+
+https://daily.juya.uk/rss.xml
+
+https://x.com/cosmtrek/status/2130959132924444944
+
+https://x.com/lifesinger/status/2130947049944457306
+
+https://x.com/AIExplorerTim/status/2130846975952384229
+
+https://x.com/fliaping/status/2130869948440551521
+
+https://x.com/szw666888/status/2130891342700327231
+
+https://x.com/Zen_with_AI/status/2130889438389788690
+
+https://www.v2ex.com/t/1263305#reply53
+
+https://x.com/SolhawkGo/status/2130364872903041227
+
+https://x.com/Tao100086/status/2130867006060773682
+
+https://x.com/xiangnong111/status/2130567809642197189
+
+https://x.com/XiaotiaoWang/status/2130852807268053022
+
+https://x.com/GitTrend0x/status/2130822366888427763
+
+https://x.com/ShiZheng24517/status/2130816648923971874
+
+https://x.com/xulijian1994/status/2130492708989128901
+
+https://x.com/0xzouzou/status/2130542969362981155
+
+
+https://x.com/QuantumTransf/status/2130671411803074956
+
+https://x.com/poolmoon6/status/2130625126827970579
+
+https://x.com/0xGky/status/2130626512462467287
+
+https://x.com/chasen_liao/status/2130534981059674334
+
+https://reverseengineeringclaudecode.com/chapters/25-bringing-it-to-the-present
+
+https://x.com/XiaotiaoWang/status/2130494699920113776
+
+https://x.com/TianciZhutc/status/2130441105091285313
+
+https://x.com/yiyirats/status/2130624247319888116
+
+https://x.com/MaiYangAI/status/2130502494371623317
+
+https://x.com/XiaotiaoWang/status/2130555612828205163
+
+https://x.com/Chenfacai0/status/2130554286199234576
+
+https://x.com/Suercha007/status/2130655343743209571
+
+https://x.com/xiaogaifun/status/2130659734219018551
+
+https://x.com/boss_leo_liu/status/2130583850753601869
+
+https://x.com/Suercha007/status/2130644445402145077
+
+https://x.com/NoraX2026/status/2130541298813984986
+
+https://x.com/ecclesialbus/status/2130514300829921603
+
+https://x.com/ScarletKc/status/2130637093030474053
+
+计算机就业现在趋势很明显了
+
+无脑转AI infra，写agent loop,虚拟化，分布式，harness，拿校招大包offer。
+
+前端网安软件开发，都是死
+
+只有AI infra是一片勃勃生机，万物竟发的世界
+
+https://github.com/qtalen/grep-mcp-tools
+
+我的解决方案是MetaSearch工具和一个元认知 skill，一个负责找能力，一个负责告诉 Agent 什么时候应该找，不然这些东西挤在上下文里面，不仅降低 agent 能力，而且花费还高。有个好处是叠几百个 MCP 工具也没关系，反正都是根据需求检索。
+
+我刚开始用阿里云的 MCP 的时候也很懵，有一百多个工具，后来发现原来可以通过在 URL 路径传参控制暴露的工具分组，比如 code_management 一组，repository 一组，这个思路才是正确的
+
+https://x.com/AdrianPunk115/status/2130317994102522108
+
+https://x.com/Tao100086/status/2130577494420173270
+
+https://x.com/antiAIvo/status/2130504759652315190
+
+https://x.com/Jerry_fsy/status/2130302511471075672
+
+https://x.com/robotbird01/status/2130295242788409431
+
+https://x.com/GitHub_Daily/status/2130241054180016180
+
+https://x.com/Edison_aware/status/2130200690446446657
+
+https://x.com/guyingjie129/status/2129899058357817360
+
+https://x.com/xiaomovps/status/2130117659266302244
+
+https://x.com/moji_ai_btc/status/2130156187710845425
+
+https://x.com/jiangding01/status/2130141156914909438
+
+https://x.com/Chenfacai0/status/2130144334976606443
+
+Machine Learning Q and AI 这本书在 GitHub 上免费开放，讲的是机器学习与 AI，值得拿来一读。
+
+它的骨架由 30 个机器学习与人工智能的核心问题搭成，从神经网络起步，一路覆盖到模型部署，要紧的知识点一次就交代到位。
+
+项目地址：http://github.com/rasbt/MachineLearning-QandAI-book
+
+在线阅读：http://sebastianraschka.com/books/ml-q-and-ai
+
+编排上，全书归入 5 条主线：神经网络、深度学习、计算机视觉、自然语言处理、模型部署，顺着这条路径学，条理清楚，重点也不易漏掉。
+
+既不必下载，也无需付费，打开页面即可阅读；刚入门的人、想进阶的人，乃至要落地实战的开发者，各层级都能用得上。
+
+https://x.com/GoGoFly23/status/2130135281391067493
+
+如果你用的是
+
+MyGo + pstack + Neon +100x 系列提示词
+
+那你的开发过程就会犹如黄油一样丝滑
+
+教育孩子的底层逻辑是：创造向往 → 带他亲眼看见 → 触动他的内心 → 激发内在动力 → 主动探索 → 自主学习 → 克服困难 → 持续成长。
+
+而不是：灌输道理 → 强加目标 → 制造焦虑 → 施加压力 → 被动服从 → 依赖监督 → 丧失兴趣 → 逃避成长。
+
+
+最近一直在用 Orca，现在挂了 12 个 Bot 在跑，巡检网站、交外链、找新词、写日报，都丢给它们了。
+
+用了这一阵，坑也踩了不少，总结了几条经验，分享给大家。
+
+1. 先设一份全局记忆
+通用的规矩别在每个 Bot 里各写一遍，统一写进全局记忆。不然 Bot 一多，改一条规矩要改十几处，改着改着就对不上了。
+
+2. 浏览器操作交给 Ego Lite
+我在全局记忆里写死了：要开网页，一律用 Ego Lite。还加了一句，每次动手前先读一遍它当前版本的说明。用法别写死，版本一变，老写法就不灵了。
+
+ 3. Computer use 交给 Cua
+我没有用他们自带的改用 Cua，在后台点，不抢你鼠标，你该干嘛干嘛。
+
+全局记忆里面要加上：活干完就放手。浏览器、开发服务器、Cua 会话，用完全部关掉。不然后台挂一堆东西，还会跟你抢焦点。
+
+ 4. Bot 开的worktree，用完就删
+Bot 派活会自己开新的工作区，上线了、合回去了，就马上删。我前两天一查，光是没删的老工作区就占了 21G，每个都带着一整套依赖。
+
+5. 想看过程就开会话，别让它自己跑命令行
+有一次我让它开个 agy 的会话，它自己改成命令行在后台跑了。没人批权限，命令被拒，最后交回来一份空汇报，过程我也看不到。
+
+现在我的规矩是：说开会话，就在 Orca 里开个我看得见的窗口。说走 CLI，才让它在后台自己跑。
+
+
+追 AI 潮流之前，先把这些前置基础补齐：
+
+学深度学习前，先学线性代数
+
+学梯度下降前，先学微积分
+
+学机器学习前，先学概率论
+
+学 PyTorch 前，先学 Python
+
+学 Transformer 前，先学神经网络
+
+啃大模型前，先学注意力机制
+
+用向量数据库前，先学 Embedding
+
+搭 AI Agent 前，先学 RAG
+
+搞大模型推理前，先学分词（Tokenization）
+
+做模型优化前，先学量化
+
+正式部署 AI 前，先学评估（Evals）
+
+热点天天都在换，最后能帮你接住变化的，还是这些最底层的东西。
+
+https://x.com/laoxiongAI/status/2130099619455779207
+
+https://x.com/zhrichard196220/status/2129996651112874259
+
+https://x.com/Tao100086/status/2130090178358439954
+
+https://x.com/EmonData/status/2129850881227338208
+
+https://x.com/meow2149/status/2129712496705458261
+
+https://x.com/xiaomovps/status/2129926785496416745
+
+https://x.com/Dlife2026/status/2129921334570607051
+
+https://x.com/0xEcho99/status/2129808986354729279
+
+"基于 t3code 改造，接入飞书 IM 与个人记忆，接进来即得到一个上下文完整的飞书 bot"
+
+https://x.com/ai_xiaomu/status/2129803841482981879
+
+https://x.com/TommyLin777/status/2129920610859917417
+
+https://x.com/Sunshin404/status/2129546761744322913
+
+https://x.com/zhngr27956/status/2127199300103147924
+
+https://x.com/chasen_liao/status/2129851012261515701
+
+https://x.com/facaishijia/status/2129846623018852787
+
+https://github.com/renweilong7/abi
+
+https://x.com/Ding2048/status/2129727700017566116
+
+https://x.com/MadDonkey004/status/2129589534472237565
+
+https://x.com/canghe/status/2129588031128830413
+
+https://x.com/Liz_LizLi/status/2129560563906957515
+
+
