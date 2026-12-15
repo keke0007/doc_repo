@@ -1,0 +1,168 @@
+https://x.com/Ding2048/status/2132850937144508548
+
+https://x.com/yisvin/status/2132800775508148277
+
+以前做大型微服务全链路压测，最核心的底座能力是请求头携带染色标记，下游数据库和消息队列识别后自动写入影子测试表，绝不污染真实生产账务。
+
+现在企业级 Agent 调外部 CRM 或工单系统做自动化回归测试时同样如此：网关必须在上下文透传 x-agent-shadow-mode 染色标，让下游测试环境自动隔离副作用数据
+
+https://x.com/alacheng/status/2132803703505916037
+
+用bot开发是不是有点刻意把需求委托给多个agent的感觉了
+
+不需要多agent. 可以给soul写一下不要主动orchestartion
+
+你主动用语义式去调用就好了。我是这样的，因为我觉得很多东西是可以沉淀成为 BOT 的经验的：
+
+先让它做不同的事情，跟他讨论一个业务，全都讨论好了之后，再让它委托使用指定的 harness 和指定的模型去完成这件事情；最后，再让它用指定的 harness 和指定的模型去跑端到端测试。
+
+就是这样玩。
+
+
+关于你的 BOT，你会沉淀单个业务渐进式暴露的相关文档。只要不把所有业务的 spec 转化为记忆，这样就不会把 BOT 的记忆打穿
+
+关于Bot的记忆，还是要给它一点点指令，让它不要乱搞。很多人用不好，就是因为他们的Bot沉淀了不同业务的具体记忆，导致那些记忆上下文串了，效果就不好了
+
+一个 Bot 对应一个业务，开发和测试交给 专门的 harness，那么 bot 相当于这个业务功能的产品经理和项目经理？
+
+OpenAI刚刚推出了Skydive能实时控电脑
+它比 Computer Use 好用并且速度快10倍以上
+
+以前 Computer Use 靠「截屏 → 思考 → 点击」，像卡顿远程桌面
+这回 Skydive 基于 Sky 和 GPT-6.1 Terra，改用实时视频流看屏幕 + 语音指挥
+
+而且：
+- 放弃轮询截图，改成实时视频流 + 语音指挥，随时可打断接管
+- OSWorld 2.1 任务从 11 分钟压到约 2 分钟
+- 仅限 macOS，面向 Pro 与 Business Premium
+
+使用限制为：
+Pro 100 / Business：5 小时/周
+Pro 200：10 小时/周
+Pro 500 默认档(17x)：25 小时/周
+Pro 500 极速档(26x)：2.7 小时/周
+
+最后还有2个坏消息是：
+Plus 用户不可以用🤡🤡🤡
+和 ChatGPT 和 Codex 共享额度🤡🤡🤡
+
+
+还是要开放式的。这样以后有好工具，你的东西和数据都是你自己的，你才可以跟着走
+
+我现在拍的那些证件照、身份证之类的，都让他保存起来；我要用的时候，让他发给我
+
+我的 Hermes 这些积累的记忆，我在用它们，比如我电脑在用其他哈尼斯的时候，就把我的 Hermes 那些记忆文件告诉他，让他以后来了解我。Grok Bot、Muse 这些可做不到这种吧
+
+现在直接复用本地Markdown+SSOT，透明好控
+
+所有工作都 sop 为 skill 了
+
+如何测试、如何写文档，链路追踪、debug.k8s 发版、访问数据库、操作云服务、扫描飞书聊天并精简为任务、自动回复飞书、数据清洗、自动报表、
+
+发现完全可以躺着一部手机干活了，就和 ai 聊下怎么做比较好
+
+
+链路追踪是我自己写的呀，我把它开放成一个 Cli ，然后又开放成一个 skill  然后有十几个 skill，我用一个 skill 再去编排这个 skill。只要我脑子一拍完，我就用一下，我就发一句：Swarm it harder ，它会触发我的编排：
+1. 开子 Agent，作为开发去写完代码
+2. 写完代码后，再开一个子 Agent，用当前主线程检查实线有没有偏移
+3. 再开一个子 Agent，做隔离的端到端测试
+4. 自动把测试分支合并，在 K8S 和 Jenkins 里等待部署完成
+5. 做金丝雀验证，或者全量验证
+6. 完成后自动写文档，写完自动发到飞书
+7. 发到飞书后，再去群里看是谁给我这个任务，自动发一条消息 at 他，再把飞书文档发给他
+8. 同时开启一个定时任务。大概一两个小时后，运维说好了，我这边自动合并到生产环境，自动发版，再把生产的 DDL 发到群里给运维
+9. 等运维回复后，再开一个 30 分钟的定时任务。运维说好了之后，我再把代码合并到生产，自己触发发版，根据项目情况判断有没有权限发版
+10. 发完版之后，同时再开启一个定时任务，两个小时后用我的链路追踪，观看功能有没有 bug
+
+这就是一个 loop
+
+
+未来企业可能只有一个 agent 部门，这个 agent 部门 提供不同部门所需要的 agent、不同部门负责人可能是单兵+agent作战了
+
+2026 Agent 异步持久化执行与长周期状态机编排引擎
+分布式持久化工作流引擎：Temporal、Restate、Inngest
+原生有环图状态机编排：LangGraph、LlamaIndex Workflows、PydanticAI Graph
+轻量化事件驱动队列：BullMQ、Kafka Streams、NATS JetStream
+你们处理跑几分钟甚至跨天等待人工审批的长周期 Agent 任务时，状态持久化底座选的是哪一类？
+
+https://x.com/gengdaJ/status/2132752683132166594
+
+https://x.com/OLDPANN/status/2132756626772054051
+
+https://x.com/kasong2048/status/2132750670503788783
+
+https://x.com/zcswl7961/status/2132732388148965580
+
+https://x.com/HavenZhao/status/2132736512030908466
+
+https://x.com/shao__meng/status/2132654800026398936
+
+https://x.com/Tao100086/status/2132642699622912065
+
+https://x.com/wfg8888/status/2132494067975983433
+
+https://x.com/zcswl7961/status/2132661923883958521
+
+https://x.com/Ding2048/status/2132381185993281880
+
+https://x.com/Ding2048/status/2132465445882167674
+
+自部署考虑用laya
+
+https://x.com/zcswl7961/status/2132408504648679901
+
+https://x.com/szw666888/status/2132435983140532720
+
+https://x.com/XiaotiaoWang/status/2132354973816193100
+
+https://x.com/HavenZhao/status/2132293747627151455
+
+
+https://emas-devops-cdn.aliyuncs.com/job/PJ857589090005421056/sffs@8.3.10.31-release-64.apk
+
+被辞退的7要3不签
+ 
+被辞退的7要3不签
+7要：①让公司开具《解除劳动合同通知书》
+②拿到正规的《离职证明》
+③确保当月社保已正常缴纳
+④确保公司及时办理社保停缴（非自愿）
+⑤按在职时长折算应得年终奖
+⑥未休年假应要求结算工资补偿
+⑦结算当月工资加法定经济补偿及所有未报销款项，离职当日必须结帐。
+ 
+3不签：①《劳动合同解除通知书》无需签字
+②任何涉及放弃权益的文件绝不签
+③《离职申请》坚决不签，一旦签字如同自愿离职，法定补偿将全部清零。
+
+
+https://x.com/xulijian1994/status/2132107251590779334
+
+https://x.com/zhrichard196220/status/2132091823548178433
+
+https://x.com/chun_wang35417/status/2132116947219501251
+
+https://x.com/HavenZhao/status/2132088251653468442
+
+https://x.com/lei74557606/status/2132001143647842591
+
+https://x.com/Suercha007/status/2132037722885796324
+
+https://x.com/alacheng/status/2132029003540164662
+
+https://x.com/UPing123zzz/status/2132004527138336935
+
+https://x.com/lksmlabc/status/2131736829049085990
+
+https://x.com/YZJZJZJZJ/status/2131969259257356410
+
+https://x.com/lannieFaFa/status/2131977419510722812
+
+https://x.com/GitTrend0x/status/2131909497148866800
+
+https://x.com/Huahuazo/status/2131839001497628993
+
+https://x.com/zcswl7961/status/2131721729370366442
+
+https://x.com/Ding2048/status/2131732318620471503
+
