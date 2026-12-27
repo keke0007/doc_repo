@@ -1,0 +1,364 @@
+https://x.com/bencongli/status/2137051175354818769
+
+https://x.com/szw666888/status/2137031389921075442
+
+https://x.com/Jade06008/status/2136773776767697325
+
+https://x.com/Jade06008/status/2137003453515968667
+
+https://x.com/nwnuyhs/status/2136913692377616659
+
+https://x.com/yujiachen_y/status/2136899682853073241
+
+https://x.com/Zen_with_AI/status/2136911265285239193
+
+https://x.com/Baofu37/status/2136828881709469720
+
+https://x.com/paul__jeo/status/2136822487719768153
+
+https://gaocegege.com/Blog/genai/fly-sprites
+
+https://x.com/besenyei/status/2136827980249014493
+
+https://x.com/SeanchenZ/status/2136798085875712368
+
+不懂就问，马斯克是不是发现了什么全世界 AI 工程师都不知道的秘密？？？
+
+OpenAI 用 Python。
+Anthropic 用 Python。
+Google 用 JAX。
+Meta 搞了个 PyTorch。
+阿里和 DeepSeek 也离不开 Python。
+
+结果老马说，xAI 抛弃 JAX，直接用裸机 C++，让 22 万张 GPU 训练 3.6 万亿参数模型的时间从 6 个月缩短到了 20 天。
+
+足足快了 9 倍。
+
+如果光换个编程语言就能省下这么多算力，其他实验室每年烧几百亿美元，怎么就没人想到这招？？
+
+https://x.com/NebulaInscribe/status/2136478605618368848
+
+https://x.com/UPing123zzz/status/2136765353850245627
+
+https://x.com/SIAxiom/status/2136795411390021911
+
+想挖那些用 ESP32 系列开发板折腾出来的开源黑科技，建议多逛逛 Reddit。
+
+尤其盯紧这几个型号：
+
+ESP32-S31：AI Agent、智能硬件
+ESP32-P4：机器视觉、自制掌机
+ESP32-S3：离线 AI、智能机器人
+ESP32-C5：双频 Wi-Fi、无线感知
+ESP32-C6：智能家居、物联网
+ESP32-C3：低成本微型设备
+
+重点蹲守这 10 个社区：
+
+r/esp32：单片机黑科技
+r/esp32projects：民间发明
+r/LocalLLaMA：本地大模型
+r/cyberDeck：赛博朋克硬件
+r/opensource：开源神器
+r/SideProject：独立开发者作品
+r/robotics：机器人与具身智能
+r/embedded：嵌入式技术
+r/homeassistant：智能家居
+r/Arduino：创意电子制作
+
+记得按最新发布排序，尤其别放过评论区。
+
+楼主还在炫耀自己的作品，评论区的老哥可能已经把成本砍了一半，功能翻了一倍，顺手还把源码扔到了 GitHub 上。
+
+试试这俩提示词呢？
+https://ping.design/inspo/zed/
+https://opendesignmd.com/designs/zed-dev/
+
+
+https://x.com/__First_Order__/status/2136498126727090253
+
+https://x.com/szw666888/status/2136729609903198558
+
+https://x.com/xiaomovps/status/2136716389989683654
+
+https://x.com/astaxie/status/2136671455832048020
+
+Orca 不是针对 Workspace 做了优化吗？虽然 Workspace 是复制目录，但它那边优化的是搞了一份增量日志，不是完整占用一份全新空间
+
+我正在设计一套自动化：飞书有人找我，就按照分流处理；领导层说人话，群里找说协作的风格；吹水和注入上下文，都不鸟他们
+
+https://x.com/Lionxsi/status/2136633594106032552
+
+https://x.com/szw666888/status/2136650472455065913
+
+https://x.com/szw666888/status/2136649462877687918
+
+https://x.com/vshengbro/status/2136493826386829688
+
+https://x.com/xicilion/status/2136611670198014002
+
+ESP32 S31
+
+https://x.com/mei_dai7158/status/2136371072442437673
+
+Tailscale 我感觉比 zerotier 好用一点 手机不用单独启动一个app了
+
+MIT 终身教授、美国国家科学院院士 Gilbert Strang，继全球畅销教材《线性代数导论》之后，又推出了硬核新作《线性代数与数据学习》。
+
+豆瓣评分 9.3，清华、MIT 等顶尖学府指定教材。
+线性代数英文原版 + 中文版。
+
+
+https://x.com/jimohuoshan/status/2136288822484718016
+
+https://x.com/lovethelife2333/status/2136366751680274802
+
+https://x.com/Lovislexus/status/2136205282162455029
+
+https://x.com/xulijian1994/status/2136146586988351848
+
+
+https://x.com/wikiva/status/2135909927961214999
+
+https://x.com/RachidSettas/status/2136107126196183283
+
+https://x.com/XiaotiaoWang/status/2136098451142197595
+
+https://github.com/zjs215/pocket-car-control
+
+https://my.feishu.cn/docx/Ep1pdc2gOoYqgdxj7RrcOEdankh
+
+自己基于pi 加inlink接入飞书bot 给老板们用的
+
+
+dsh是我专用破甲harnness
+
+
+那个啥dsh-pure很好用
+
+https://x.com/Ding2048/status/2136063307916185690
+
+https://x.com/kewangx/status/2131918232118497680
+
+https://x.com/AdrianPunk115/status/2135972770655940953
+
+https://x.com/momoai_daily/status/2136040373403476062
+
+这个行情下，如果不知道做点啥，那就来学习一下机器学习和 LLM 吧。
+
+打开 CS229 和 CS336 页面，然后在 colab 上直接开始学习。
+
+https://x.com/supezen/status/2136024739378610276
+
+https://x.com/zcswl7961/status/2135975446101491912
+
+https://x.com/Zen_with_AI/status/2135970179154956606
+
+https://x.com/zcswl7961/status/2135954872055026001
+
+https://x.com/Shijie_MiniMax/status/2135958034560291222
+
+
+For you
+Following
+费曼输出群
+Tech
+
+See new posts
+Your Home Timeline
+老Z · 后端与AI工程
+@zcswl7961
+·
+43m
+Agent Harness Runtime的身份认证和权限架构体系
+整理了八张更直观的架构图，这个也是我这篇文章的补充，看完你会有更清晰的认识。
+Quote
+老Z · 后端与AI工程
+@zcswl7961
+·
+21h
+Agent Harness 运行时架构拆解：从一次补数超时，看懂决策循环、工具执行与状态恢复
+上一篇拆 Prompts → Context → Harness → Loop → Graph 的时候
+ 
+讲到 Graph 可以把执行进度存成 Checkpoint，进程挂了，换个 Worker 从断点继续跑。
+这里有个细节，值得单独拿出来写一篇。...
+Google Antigravity
+
+@antigravity
+Ad
+Ask for a tennis game controlled by your own swing. Agents in Google Antigravity build the game and the motion controls.
+Show more
+From antigravity.google
+Tao Wang
+@Tao100086
+·
+45m
+斯坦福CS193T《Thinking with AI（用 AI 思考）》，2026 年普通人与 AI 协作的技能与最核心的认知盲区，探讨如何在深度使用AI的同时，不把自己的脑子用废。推荐给非编程人员。
+
+中英文双语字幕版已经全部翻译完毕，可以关注B站视频号：阿宅在AI时代。
+
+地址见评论区
+山景城小路
+@Zen_with_AI
+·
+1h
+圣诞节前夕🎄，Claude Code作者Boris Cherny亲自讲他现在到底怎么用自己做的工具。都是干货。
+
+95% 工作在 Projects 里，5% 在 Slack 里 tag Claude，很少用 CLI。几乎全跑云端，本地只留 Wi-Fi 调试、清磁盘这类必须本地的活，任务能无人值守跑几小时到几周。Auto mode 全开，不再反复点批准。
+
+最重要一条：给 Claude 端到端验证自己工作的方法，iOS 模拟器、Chrome 插件点网站、Docker 跑服务都行，再配 verify skills。它能自己找 bug、测边界、修视觉不一致。
+
+定时 routines 做周维护：删死代码、模糊测试找崩溃、修 flaky 测试、提 CI 速度、减包体积、更新文档。提示词别写步骤，像对同事交代结果。把 GitHub、
+Datadog、Slack、BigQuery、Google Docs 接进来，决策别靠二手摘要。产品原则、设计原则、威胁模型写进仓库 PRODUCT.md、DESIGN.md、SECURITY.md。
+
+Anthropic 内部多数代码审查和批准已自动化，他只亲自确认 CI 绿了再发。Opus 4.8 后优化 CI、包体积、性能特别强，给目标如 p90 CI 低于 5 分钟、页面加载低于 500ms，让它自己 profile 迭代。进新代码库要解释视频和 artifacts。
+最后一条：专挑觉得太难的事问它，分析客户访谈、写产品战略、写编译器都行，模型常比你想的能干。
+
+
+https://x.com/XiaotiaoWang/status/2135622741696880764
+
+https://x.com/siantgirl/status/2135624541649150357
+
+https://x.com/realchendahuang/status/2135786197733748861
+
+一篇很好很有深度的文章！
+
+很多后端和软件工程师最近都在焦虑“写代码被 AI 替代”，但 Katelyn 这篇把话挑得很透：旧的 CRUD 岗在收缩，真正的生产级基建深水区才刚打开。
+当数千个持久化的 Multi-Agent 跑进科研和硬件设计，这三块几乎全是空白地，也是工程师最该扎进去的护城河：
+1. 超越 K8s 的新基建：Agent 是有状态、长周期、随时挂起等工具或人工确认的单实例负载，现有的无状态容器调度根本兜不住。
+2. 身份鉴权与沙箱隔离：On-behalf-of 动态委托鉴权、跨 Agent 信任链、防漏洞与不可信代码隔离，全都是开放难题。
+3. 可观测与熔断（Kill Switch）：不可篡改的 OTel 全链路追踪 + 毫秒级紧急刹车，是让系统跑偏时不炸场的最后防线。
+与其为“AI 写代码”内耗，不如去啃这三块硬骨头。你们团队目前在落地 Agent 时，最先卡住的是哪一层？
+
+
+事实上英语很重要（对于母语是中文的人来说），很多人不明白，英语其实不是语言，语言只是表层的东西，语法，词汇，那些都不重要，英语是一种思维，一种有别于中文的思维，但是为了学会英语，我们需要从词汇和语料学起（甚至不需要语法，语法只是一些拙劣的，经验性的总结）
+
+我们的大脑天生擅长总结规律，当我们摄入足够的语料，我们会有一些直觉性的语感，那个就是我们的学习成果，为了达到这个效果，我们需要不断的沉浸式地重复背诵同一篇语料，就像机器学习预训练的过程一样，
+
+我过去就是这样学的，现在我已经能在两种语言间自由切换了，只是我在英文上的词汇相较于中文更少，语言的底层逻辑是一样的，所有人其实都能轻松掌握多门语言，只是很多现存的教育方式是错误的，抹杀了很多人的天性让人们对学习英语产生恐惧
+
+学习一门语言很简单，找一篇自己喜欢的外语文章，理解透，到能背下来的程度，并且能用口读出来，就基本成功了一半，接下来就是大量的重复这个过程，扩充语料。
+
+https://x.com/Suercha007/status/2135749600451637273
+
+https://x.com/XiaotiaoWang/status/2135707163213361410
+
+https://x.com/ianneo_ai/status/2135664732329930979
+
+https://x.com/WULAB_AI/status/2135614464074625498
+
+https://x.com/XiaotiaoWang/status/2135669807139684847
+
+https://x.com/Linwzot/status/2135673015341875360
+
+https://github.com/cs329z
+
+https://x.com/xiaomovps/status/2135650508576878646
+
+https://x.com/zcswl7961/status/2135621172951969859
+
+https://x.com/zcswl7961/status/2135606325245866122
+
+https://x.com/xiaomovps/status/2135605570535039119
+
+https://x.com/Zen_with_AI/status/2135621054311870952
+
+https://x.com/Lucy_love_AI/status/2135302128956780935
+
+https://x.com/Stanleysobest/status/2135590061651775874
+
+https://x.com/nobita_3D/status/2135359331902324975
+
+https://x.com/howie_serious/status/2135549397446557982
+
+https://x.com/zhouyi_ai/status/2135560953194492017
+
+https://x.com/KengGuangLong/status/2135582880134787295
+
+https://x.com/Tao100086/status/2135554124121096418
+
+https://x.com/Stanleysobest/status/2135555900098404570
+
+https://x.com/zcswl7961/status/2135571217679544719
+
+https://x.com/tutukeke22/status/2135232109807825099
+
+https://x.com/lalala37113610/status/2135260699647770756
+
+https://x.com/zcswl7961/status/2135472218112999875
+
+
+https://x.com/fishjar/status/2135390176734020025
+
+https://poteto.fyi/
+
+格鲁夫给经理人的第一课
+
+https://x.com/yzhao010/status/2135435123458003114
+
+https://x.com/Zen_with_AI/status/2135427761896558781
+
+半导体产业链，👇捋清楚。
+
+上游：材料 + 设备
+
+• 材料：硅片、光刻胶、光掩模、电子特气、抛光材料、湿电子化学品、溅射靶材、封装材料
+
+• 设备：单晶炉、刻蚀机、气相沉积、光刻机、涂胶显影、检测装备、清洗机、引线键合机
+
+中游：设计 → 制造 → 封测
+
+• 集成电路：存储、逻辑、微处理器、模拟芯片
+
+• 分立器件：IGBT、MOSFET、二极管、晶闸管
+
+• 传感器：MEMS、图像传感器
+
+• 光电子
+
+下游：终端应用
+
+移动通信、个人电脑、云计算、大数据、汽车电子、物联网、工业电子、太空军事、虚拟现实、人工智能、LED。
+越往上游，卡脖子越集中；下游需求越广，产业逻辑越清楚
+
+
+https://x.com/Tao100086/status/2135344908215169152
+
+https://x.com/naki2012/status/2135361868021547490
+
+https://x.com/Jerry_fsy/status/2135344585861980344
+
+https://x.com/xxxxxyy313/status/2135351985817915681
+
+
+https://x.com/zcswl7961/status/2135341250131701951
+
+https://x.com/xiaomovps/status/2135369704151924837
+
+https://x.com/leaf_sanren/status/2135322272827347331
+
+我用的 io.github.jqssun.btremote
+
+
+https://pi.dev/roam
+
+overlay and abstract everything to skill  . then just orchestrate the skill do the work.
+
+
+whenever you find yourself correcting your agent, tell it to "shift left"
+
+### Correction escalation
+
+Treat normal corrections as local fixes by default.
+
+Use shift-left only when the correction reveals a repeated,
+upstream, cross-cutting, safety-related, or preventable failure.
+Then add the smallest earlier check that can prevent recurrence.
+Do not start a full retrospective for a one-off local mistake.
+
+@3k123456
+
+
+shift-left模型估计训练过 毕竟是术语
+
+
